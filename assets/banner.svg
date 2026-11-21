@@ -1,0 +1,23 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sadd — building expressive desktop and Android experiences">
+  <!-- M3 roles, light scheme, seed #6750A4 (generated via HCT) -->
+  <defs>
+    <path id="cookie8" d="M 0.5000 0.0000 A 0.2373 0.2373 0 0 1 0.8536 0.1464 A 0.2373 0.2373 0 0 1 1.0000 0.5000 A 0.2373 0.2373 0 0 1 0.8536 0.8536 A 0.2373 0.2373 0 0 1 0.5000 1.0000 A 0.2373 0.2373 0 0 1 0.1464 0.8536 A 0.2373 0.2373 0 0 1 0.0000 0.5000 A 0.2373 0.2373 0 0 1 0.1464 0.1464 A 0.2373 0.2373 0 0 1 0.5000 0.0000 Z"/>
+    <path id="cookie4" d="M 0.5000 0.0000 A 0.4384 0.4384 0 0 1 1.0000 0.5000 A 0.4384 0.4384 0 0 1 0.5000 1.0000 A 0.4384 0.4384 0 0 1 0.0000 0.5000 A 0.4384 0.4384 0 0 1 0.5000 0.0000 Z"/>
+  </defs>
+
+  <!-- surface container card, extra-large corner (48, Expressive bold scale) -->
+  <rect x="0" y="0" width="1280" height="400" rx="48" fill="#f2ecf1"/>
+
+  <!-- decorative shape cluster: flower (back) + square + full-round pill (front) -->
+  <use href="#cookie8" transform="translate(985 175) scale(220) translate(-0.5 -0.5)" fill="#e9ddff"/>
+  <rect x="1105" y="95" width="88" height="88" rx="20" fill="#e8def8" transform="rotate(8 1149 139)"/>
+  <rect x="830" y="252" width="260" height="64" rx="32" fill="#ffd9e3" transform="rotate(-8 960 284)"/>
+  <circle cx="760" cy="95" r="14" fill="#6750a4"/>
+  <use href="#cookie4" transform="translate(737 318) scale(58) translate(-0.5 -0.5)" fill="#e8def8"/>
+  <circle cx="1213" cy="298" r="10" fill="#7e5260"/>
+
+  <!-- text: emphasized headline + on-surface-variant body -->
+  <text x="88" y="168" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="#1c1b1e" letter-spacing="-1">sadd</text>
+  <text x="90" y="228" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400" fill="#49454e">Building expressive desktop &amp; Android experiences</text>
+  <text x="90" y="266" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#7e5260">Material 3 Expressive · Kotlin · C++ · Rust · Python</text>
+</svg>
