@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img width="100%" src="assets/banner.svg" alt="sadd — building expressive desktop and Android experiences">
+  <img width="100%" src="assets/banner.svg" alt="wafuv — building expressive desktop and Android experiences">
 </picture>
 
 ## About
